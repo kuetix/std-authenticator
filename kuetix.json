@@ -1,0 +1,20 @@
+{
+  "name": "kuetix/authenticator",
+  "type": "package",
+  "description": "Kuetix engine package: TOTP authenticator-app two-factor auth (Google Authenticator / Authy / 1Password compatible). Hand-rolled RFC 6238 TOTP, a server-owned enroll/confirm handshake (the client never round-trips the secret), a scannable QR code (PNG data: URL) alongside the manual-entry secret, bcrypt-hashed one-time backup codes, and anti-replay on verify. Ships authenticator/{enroll,verify,manage} transitions - no internal workflows, consumed directly from a host app's own WSL.",
+  "version": "0.1.0",
+  "engine": "v1.2.0",
+  "publisher": "",
+  "keywords": [
+    "kuetix",
+    "kuetix/authenticator",
+    "authenticator",
+    "totp",
+    "2fa",
+    "mfa",
+    "qr-code",
+    "backup-codes",
+    "package",
+    "module"
+  ]
+}

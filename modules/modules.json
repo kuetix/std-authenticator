@@ -1,0 +1,663 @@
+{
+  "authenticator/enroll": {
+    "info": {
+      "go_module": "github.com/kuetix/authenticator",
+      "namespace": "authenticator",
+      "class": "enroll",
+      "label": "Enroll Module",
+      "description": "Handles enroll operations for authenticator service"
+    },
+    "methods": [
+      {
+        "value": "BeginEnroll",
+        "label": "BeginEnroll(userId string, issuer string, accountLabel string) (r domain.FlowStepResult)",
+        "names": "BeginEnroll(userId, issuer, accountLabel) r",
+        "types": "BeginEnroll(string, string, string) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/enroll.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "enroll",
+          "name": "BeginEnroll",
+          "receiver_type": "*enrollTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "userId",
+            "issuer",
+            "accountLabel"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "CancelEnroll",
+        "label": "CancelEnroll(userId string) (r domain.FlowStepResult)",
+        "names": "CancelEnroll(userId) r",
+        "types": "CancelEnroll(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/enroll.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "enroll",
+          "name": "CancelEnroll",
+          "receiver_type": "*enrollTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "userId"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "ConfirmEnroll",
+        "label": "ConfirmEnroll(userId string, code string) (r domain.FlowStepResult)",
+        "names": "ConfirmEnroll(userId, code) r",
+        "types": "ConfirmEnroll(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/enroll.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "enroll",
+          "name": "ConfirmEnroll",
+          "receiver_type": "*enrollTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "userId",
+            "code"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "BeginEnroll",
+        "label": "BeginEnroll(userId string, issuer string, accountLabel string) (r domain.FlowStepResult)",
+        "names": "BeginEnroll(userId, issuer, accountLabel) r",
+        "types": "BeginEnroll(string, string, string) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/enroll.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "enroll",
+          "name": "BeginEnroll",
+          "receiver_type": "*enrollTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "userId",
+            "issuer",
+            "accountLabel"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "ConfirmEnroll",
+        "label": "ConfirmEnroll(userId string, code string) (r domain.FlowStepResult)",
+        "names": "ConfirmEnroll(userId, code) r",
+        "types": "ConfirmEnroll(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/enroll.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "enroll",
+          "name": "ConfirmEnroll",
+          "receiver_type": "*enrollTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "userId",
+            "code"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "CancelEnroll",
+        "label": "CancelEnroll(userId string) (r domain.FlowStepResult)",
+        "names": "CancelEnroll(userId) r",
+        "types": "CancelEnroll(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/enroll.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "enroll",
+          "name": "CancelEnroll",
+          "receiver_type": "*enrollTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "userId"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      }
+    ]
+  },
+  "authenticator/manage": {
+    "info": {
+      "go_module": "github.com/kuetix/authenticator",
+      "namespace": "authenticator",
+      "class": "manage",
+      "label": "Manage Module",
+      "description": "Handles manage operations for authenticator service"
+    },
+    "methods": [
+      {
+        "value": "Disable",
+        "label": "Disable(userId string) (r domain.FlowStepResult)",
+        "names": "Disable(userId) r",
+        "types": "Disable(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/manage.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "manage",
+          "name": "Disable",
+          "receiver_type": "*manageTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "userId"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "IsEnabled",
+        "label": "IsEnabled(userId string) (r domain.FlowStepResult)",
+        "names": "IsEnabled(userId) r",
+        "types": "IsEnabled(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/manage.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "manage",
+          "name": "IsEnabled",
+          "receiver_type": "*manageTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "userId"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Status",
+        "label": "Status(userId string) (r domain.FlowStepResult)",
+        "names": "Status(userId) r",
+        "types": "Status(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/manage.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "manage",
+          "name": "Status",
+          "receiver_type": "*manageTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "userId"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "IsEnabled",
+        "label": "IsEnabled(userId string) (r domain.FlowStepResult)",
+        "names": "IsEnabled(userId) r",
+        "types": "IsEnabled(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/manage.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "manage",
+          "name": "IsEnabled",
+          "receiver_type": "*manageTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "userId"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Disable",
+        "label": "Disable(userId string) (r domain.FlowStepResult)",
+        "names": "Disable(userId) r",
+        "types": "Disable(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/manage.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "manage",
+          "name": "Disable",
+          "receiver_type": "*manageTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "userId"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "RegenerateBackupCodes",
+        "label": "RegenerateBackupCodes(userId string) (r domain.FlowStepResult)",
+        "names": "RegenerateBackupCodes(userId) r",
+        "types": "RegenerateBackupCodes(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/manage.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "manage",
+          "name": "RegenerateBackupCodes",
+          "receiver_type": "*manageTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "userId"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "RegenerateBackupCodes",
+        "label": "RegenerateBackupCodes(userId string) (r domain.FlowStepResult)",
+        "names": "RegenerateBackupCodes(userId) r",
+        "types": "RegenerateBackupCodes(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/manage.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "manage",
+          "name": "RegenerateBackupCodes",
+          "receiver_type": "*manageTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "userId"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "Status",
+        "label": "Status(userId string) (r domain.FlowStepResult)",
+        "names": "Status(userId) r",
+        "types": "Status(string) domain.FlowStepResult",
+        "description": "Function with 1 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/manage.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "manage",
+          "name": "Status",
+          "receiver_type": "*manageTransitions",
+          "num_in": 1,
+          "num_out": 1,
+          "arg_types": [
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "userId"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      }
+    ]
+  },
+  "authenticator/verify": {
+    "info": {
+      "go_module": "github.com/kuetix/authenticator",
+      "namespace": "authenticator",
+      "class": "verify",
+      "label": "Verify Module",
+      "description": "Handles verify operations for authenticator service"
+    },
+    "methods": [
+      {
+        "value": "IssueLoginChallenge",
+        "label": "IssueLoginChallenge(userId string, username string, email string) (r domain.FlowStepResult)",
+        "names": "IssueLoginChallenge(userId, username, email) r",
+        "types": "IssueLoginChallenge(string, string, string) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/verify.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "verify",
+          "name": "IssueLoginChallenge",
+          "receiver_type": "*verifyTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "userId",
+            "username",
+            "email"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "VerifyCode",
+        "label": "VerifyCode(userId string, code string) (r domain.FlowStepResult)",
+        "names": "VerifyCode(userId, code) r",
+        "types": "VerifyCode(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/verify.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "verify",
+          "name": "VerifyCode",
+          "receiver_type": "*verifyTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "userId",
+            "code"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "IssueLoginChallenge",
+        "label": "IssueLoginChallenge(userId string, username string, email string) (r domain.FlowStepResult)",
+        "names": "IssueLoginChallenge(userId, username, email) r",
+        "types": "IssueLoginChallenge(string, string, string) domain.FlowStepResult",
+        "description": "Function with 3 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/verify.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "verify",
+          "name": "IssueLoginChallenge",
+          "receiver_type": "*verifyTransitions",
+          "num_in": 3,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "userId",
+            "username",
+            "email"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "VerifyLoginChallenge",
+        "label": "VerifyLoginChallenge(challengeId string, code string) (r domain.FlowStepResult)",
+        "names": "VerifyLoginChallenge(challengeId, code) r",
+        "types": "VerifyLoginChallenge(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/verify.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "verify",
+          "name": "VerifyLoginChallenge",
+          "receiver_type": "*verifyTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "challengeId",
+            "code"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "VerifyCode",
+        "label": "VerifyCode(userId string, code string) (r domain.FlowStepResult)",
+        "names": "VerifyCode(userId, code) r",
+        "types": "VerifyCode(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/verify.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "verify",
+          "name": "VerifyCode",
+          "receiver_type": "*verifyTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "userId",
+            "code"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      },
+      {
+        "value": "VerifyLoginChallenge",
+        "label": "VerifyLoginChallenge(challengeId string, code string) (r domain.FlowStepResult)",
+        "names": "VerifyLoginChallenge(challengeId, code) r",
+        "types": "VerifyLoginChallenge(string, string) domain.FlowStepResult",
+        "description": "Function with 2 input(s) and 1 output(s)",
+        "method": {
+          "go_module": "github.com/kuetix/authenticator",
+          "file_path": "modules/authenticator/transitions/verify.go",
+          "module_path": "modules",
+          "namespace": "authenticator",
+          "class": "verify",
+          "name": "VerifyLoginChallenge",
+          "receiver_type": "*verifyTransitions",
+          "num_in": 2,
+          "num_out": 1,
+          "arg_types": [
+            "string",
+            "string"
+          ],
+          "return_types": [
+            "domain.FlowStepResult"
+          ],
+          "arg_names": [
+            "challengeId",
+            "code"
+          ],
+          "return_names": [
+            "r"
+          ]
+        }
+      }
+    ]
+  }
+}
